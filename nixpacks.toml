@@ -1,0 +1,5 @@
+[phases.setup]
+nixPkgs = ["nodejs_22", "ffmpeg"]
+
+[start]
+cmd = "npm run db:migrate && npm start"
